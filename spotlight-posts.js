@@ -33,6 +33,98 @@
 
 window.SPOTLIGHT_POSTS = [
   /* ---------------------------------------------------------------
+     BOARD & TEACHERS OPEN SESSION — 이사회·교사회 공개 질의응답 (Dec 5, 2026)
+     Open Q&A both directions: operations, finances, challenges,
+     successes. Chairman Howard Jung (정호진 이사장) stayed on afterwards
+     to start the teachers on the Dec 12 closing lesson — a closing
+     note here; the 종강식 and 재래시장 get their own article.
+     "## " at the start of a body item = section heading.
+     --------------------------------------------------------------- */
+  {
+    slug:     "board-teachers-open-session-2026",
+    date:     "2026-12-05",
+    category: { en: "School News", ko: "학교 소식" },
+
+    title: {
+      en: "The Board and the teachers sit down together and ask each other everything",
+      ko: "북알라바마한국학교 이사회와 교사회, 한자리에 모여 서로에게 묻다"
+    },
+
+    dek: {
+      en: "Operations, finances, the challenges the school is carrying and what has gone well — a morning in which the Board of Trustees and the Teachers' Council put their questions to each other with no set agenda, and each described the school as it looks from where they sit.",
+      ko: "학교 운영과 재정, 학교가 안고 있는 과제와 그동안 거둔 성과까지… 이사회와 교사회가 정해진 순서 없이 서로에게 묻고 답하며, 각자의 자리에서 보이는 학교를 나눈 하루"
+    },
+
+    image:    "assets/spotlight/board-teachers-2026-qa.jpg",
+    imageAlt: {
+      en: "Two trustees of the North Alabama Korean School at a round table during the open session, one speaking with a hand raised mid-explanation.",
+      ko: "공개 질의응답 중 둥근 탁자에 앉은 북알라바마한국학교 이사 두 사람. 한 사람이 손을 들어 보이며 설명하고 있다."
+    },
+
+    author: { en: "North Alabama Korean School", ko: "북알라바마 한국학교" },
+
+    body: [
+      { en: "On Saturday, December 5, the Board of Trustees and the Teachers' Council of the North Alabama Korean School met for an open question-and-answer session. Teachers put their questions directly to the trustees, the trustees set out where they see the school heading, and the teachers' account of what it takes to run the school week to week went back to the Board in their own words.",
+        ko: "지난 12월 5일 토요일, 북알라바마한국학교 이사회와 교사회가 한자리에 모여 공개 질의응답 시간을 가졌습니다. 교사들이 궁금한 점을 이사진에게 직접 물었고, 이사진은 학교가 나아가려는 방향을 설명했으며, 매주 학교를 꾸려 가는 교사들의 이야기도 그들의 말 그대로 이사회에 전해졌습니다." },
+
+      { en: "The Board is the school's governing body: it approves the annual budget, oversees the school's finances, and keeps the school in good standing. The Teachers' Council runs the academic program in the classroom every Saturday. Both carry the school from where they stand, but the chance to see the other's view of it first-hand does not come often. This session was arranged to close that distance.",
+        ko: "이사회는 학교의 최고 의결 기구로서 연간 예산을 승인하고 학교 재정을 감독하며 학교가 바르게 운영되도록 책임집니다. 교사회는 매주 토요일 교실에서 교육과정을 운영합니다. 두 축이 각자의 자리에서 학교를 지탱하고 있지만, 서로가 보는 풍경을 직접 확인할 기회는 많지 않습니다. 이번 자리는 그 사이의 거리를 좁히기 위해 마련되었습니다." },
+
+      { en: "## What each side sees from where it sits",
+        ko: "## 각자의 자리에서 보이는 것" },
+
+      { en: "The session was left open rather than run to a set agenda. The questions ranged across the school's operations and its finances, the challenges it is carrying, and what has gone well. Teachers asked about the reasoning behind decisions they had only seen the result of, and trustees explained what had been weighed before each one.",
+        ko: "질의응답은 정해진 순서를 두지 않고 열린 형식으로 진행되었습니다. 학교 운영과 재정, 학교가 안고 있는 과제와 그동안 거둔 성과까지 폭넓은 주제가 오갔습니다. 교사들은 결과만 보아 온 결정들의 배경을 물었고, 이사진은 그 결정에 앞서 어떤 점들을 함께 저울질했는지 설명했습니다." },
+
+      { en: "The conversation ran the other way as well. Teachers described what they meet in the classroom week after week — preparing lessons, receiving the students, the difficulties that come with it and the rewards they have found inside it. A school the trustees had largely read in numbers and plans came back to them as classroom hours, and for the teachers the larger picture their own year sits inside came into clearer view.",
+        ko: "이야기는 반대 방향으로도 이어졌습니다. 교사들은 매주 교실에서 마주하는 일들 — 수업을 준비하고 학생들을 맞이하는 과정, 그 안에서 겪는 어려움과 확인한 보람 — 을 전했습니다. 숫자와 계획으로 주로 접하던 학교가 이사진에게는 교실의 시간으로 다시 다가왔고, 교사들에게는 자신들의 한 해가 놓인 큰 그림이 한층 또렷해졌습니다." },
+
+      { en: "## Looking in the same direction",
+        ko: "## 같은 방향을 보고 있는가" },
+
+      { en: "The value of a session like this is not in the conclusions it reaches. It is in putting the school as the Board sees it and the school as the classroom sees it on the same table, and checking that the two are pointed the same way. That is what the questions and answers of the morning were for.",
+        ko: "이런 자리의 가치는 결론을 내리는 데 있지 않습니다. 재정과 운영을 책임지는 쪽이 보는 학교와 교실을 책임지는 쪽이 보는 학교를 같은 탁자 위에 함께 올려놓고, 두 쪽이 같은 방향을 향하고 있는지 확인하는 데 있습니다. 이날 오간 질문과 답은 바로 그 확인을 위한 것이었습니다." },
+
+      { en: "A school is carried by more than one group of people, and they do not always stand close enough to see the same thing. Hearing it from each other directly, rather than second-hand, is what keeps that from happening.",
+        ko: "학교는 한 무리의 사람들만으로 굴러가지 않으며, 그들이 늘 같은 것을 볼 만큼 가까이 서 있는 것도 아닙니다. 건너 들은 이야기가 아니라 서로에게 직접 듣는 일이, 그 거리가 벌어지지 않게 하는 방법입니다." },
+
+      { en: "Once the questions were done, Chairman of the Board Howard Jung stayed on to start the teachers on the lesson that closes the term. The 2026 fall-term closing ceremony falls on Saturday, December 12, and the school's traditional market opens the same day.",
+        ko: "질의응답을 마친 뒤에는 정호진 이사장이 남아 교사들과 함께 학기를 마무리하는 수업 준비에 들어갔습니다. 2026년 가을학기 종강식은 12월 12일 토요일에 열리며, 재래시장도 같은 날 문을 엽니다." },
+
+      { en: "The North Alabama Korean School will go on making room for the classroom and the Board to hear each other directly.",
+        ko: "앞으로도 북알라바마한국학교는 교실과 이사회가 서로의 이야기를 직접 듣는 자리를 이어 가겠습니다." }
+    ],
+
+    /* In-article photos. "after" = the body item each photo follows (headings count). */
+    gallery: [
+      {
+        src:   "assets/spotlight/board-teachers-2026.jpg",
+        after: 5,
+        alt: {
+          en: "Trustees and teachers of the North Alabama Korean School seated around round tables for the open session.",
+          ko: "공개 질의응답을 위해 둥근 탁자에 둘러앉은 북알라바마한국학교 이사진과 교사들."
+        },
+        caption: {
+          en: "Questions in both directions, with no set agenda.",
+          ko: "정해진 순서 없이, 양쪽으로 오간 질문들."
+        }
+      },
+      {
+        src:   "assets/spotlight/board-teachers-2026-planning.jpg",
+        after: 9,
+        alt: {
+          en: "Trustees and teachers at round tables facing a screen announcing the end-of-term closing ceremony on December 12.",
+          ko: "12월 12일 종강식을 안내하는 화면을 마주하고 둥근 탁자에 앉은 이사진과 교사들."
+        },
+        caption: {
+          en: "The term closes on December 12.",
+          ko: "학기는 12월 12일에 마무리됩니다."
+        }
+      }
+    ]
+  },
+
+  /* ---------------------------------------------------------------
      TTEOKBOKKI DAY — 떡볶이 특별 수업 (November 7, 2026)
      Led by Vice-Principal Lee Owen (이지숙 교감); all the teachers took
      part. Royal (soy sauce, beef, mushrooms) vs modern (gochujang,
