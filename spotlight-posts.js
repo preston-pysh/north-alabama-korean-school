@@ -35,8 +35,8 @@ window.SPOTLIGHT_POSTS = [
   /* ---------------------------------------------------------------
      BOARD & TEACHERS OPEN SESSION — 이사회·교사회 공개 질의응답 (Dec 5, 2026)
      Open Q&A both directions: operations, finances, challenges,
-     successes. Chairman Howard Jung (정호진 이사장) stayed on afterwards
-     to start the teachers on the Dec 12 closing lesson — a closing
+     successes. Principal Demi Pysh (문동미 학교장) then led the teachers
+     through preparations for the Dec 12 closing lesson — a closing
      note here; the 종강식 and 재래시장 get their own article.
      "## " at the start of a body item = section heading.
      --------------------------------------------------------------- */
@@ -88,8 +88,8 @@ window.SPOTLIGHT_POSTS = [
       { en: "A school is carried by more than one group of people, and they do not always stand close enough to see the same thing. Hearing it from each other directly, rather than second-hand, is what keeps that from happening.",
         ko: "학교는 한 무리의 사람들만으로 굴러가지 않으며, 그들이 늘 같은 것을 볼 만큼 가까이 서 있는 것도 아닙니다. 건너 들은 이야기가 아니라 서로에게 직접 듣는 일이, 그 거리가 벌어지지 않게 하는 방법입니다." },
 
-      { en: "Once the questions were done, Chairman of the Board Howard Jung stayed on to start the teachers on the lesson that closes the term. The 2026 fall-term closing ceremony falls on Saturday, December 12, and the school's traditional market opens the same day.",
-        ko: "질의응답을 마친 뒤에는 정호진 이사장이 남아 교사들과 함께 학기를 마무리하는 수업 준비에 들어갔습니다. 2026년 가을학기 종강식은 12월 12일 토요일에 열리며, 재래시장도 같은 날 문을 엽니다." },
+      { en: "Once the questions were done, Principal Demi Pysh led the teachers through preparations for the lesson that closes the term. The 2026 fall-term closing ceremony falls on Saturday, December 12, and the school's traditional market opens the same day.",
+        ko: "질의응답을 마친 뒤에는 문동미 학교장이 교사들과 함께 학기를 마무리하는 수업 준비를 이끌었습니다. 2026년 가을학기 종강식은 12월 12일 토요일에 열리며, 재래시장도 같은 날 문을 엽니다." },
 
       { en: "The North Alabama Korean School will go on making room for the classroom and the Board to hear each other directly.",
         ko: "앞으로도 북알라바마한국학교는 교실과 이사회가 서로의 이야기를 직접 듣는 자리를 이어 가겠습니다." }
@@ -107,18 +107,6 @@ window.SPOTLIGHT_POSTS = [
         caption: {
           en: "Questions in both directions, with no set agenda.",
           ko: "정해진 순서 없이, 양쪽으로 오간 질문들."
-        }
-      },
-      {
-        src:   "assets/spotlight/board-teachers-2026-planning.jpg",
-        after: 9,
-        alt: {
-          en: "Trustees and teachers at round tables facing a screen announcing the end-of-term closing ceremony on December 12.",
-          ko: "12월 12일 종강식을 안내하는 화면을 마주하고 둥근 탁자에 앉은 이사진과 교사들."
-        },
-        caption: {
-          en: "The term closes on December 12.",
-          ko: "학기는 12월 12일에 마무리됩니다."
         }
       }
     ]
