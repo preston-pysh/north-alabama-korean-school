@@ -82,7 +82,8 @@
      resolve whether we're on the homepage or the /spotlight/ page */
   var ROOT_PREFIX =
     (location.pathname.indexOf("/spotlight/") !== -1 ||
-     location.pathname.indexOf("/board/") !== -1) ? "../" : "";
+     location.pathname.indexOf("/board/") !== -1 ||
+     location.pathname.indexOf("/spring27/") !== -1) ? "../" : "";
   function asset(p) { return p ? ROOT_PREFIX + p : p; }
 
   function articleUrl(slug) {
@@ -1193,6 +1194,31 @@
   }
 
   /* =================================================================
+     SPRING SIGN-UP — the short landing page at /spring27/
+     ================================================================= */
+  function renderSpringPage() {
+    var hero = $("springHero");
+    if (!hero) return;
+    var s = SITE.spring || {};
+    renderNav();
+    document.title = t(s.title) + " · " + orgName();
+    var facts = (s.facts || []).map(function (f) {
+      return "<span>" + esc(t(f)) + "</span>";
+    }).join("");
+    hero.innerHTML =
+      (ORG.logo ? '<img class="hero-logo" src="' + esc(asset(ORG.logo)) + '" alt="">' : "") +
+      '<div class="hero-eyebrow">' + esc(t(s.eyebrow)) + "</div>" +
+      "<h1>" + esc(t(s.title)) + "</h1>" +
+      '<p style="margin-bottom:30px">' + esc(t(s.lede)) + "</p>" +
+      '<div class="hero-meta">' + facts + "</div>" +
+      '<div class="hero-actions">' +
+        '<a class="btn btn-primary" href="' + esc(s.buttonHref || "#") + '">' + esc(t(s.buttonLabel)) + "</a>" +
+        '<a class="btn btn-ghost" href="../index.html">' + esc(t(s.exploreLabel)) + "</a>" +
+      "</div>";
+    renderFooter();
+  }
+
+  /* =================================================================
      SCROLL REVEAL
      ================================================================= */
   var revealObs = null;
@@ -1245,6 +1271,8 @@
       renderSpotlightIndex();
     } else if ($("governanceInner")) {
       renderGovernance();
+    } else if ($("springHero")) {
+      renderSpringPage();
     } else {
       renderNav();
       renderHero();

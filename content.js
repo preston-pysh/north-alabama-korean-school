@@ -103,8 +103,8 @@ window.SITE = {
      ================================================================= */
   hero: {
     eyebrow: {
-      en: "Fall 2026 enrollment is open · classes begin August 15",
-      ko: "2026년 가을학기 등록 접수 중 · 8월 15일 개강"
+      en: "Spring 2027 enrollment is open · classes begin January 16",
+      ko: "2027년 봄학기 등록 접수 중 · 1월 16일 개강"
     },
     headline: {
       en: "A warm place to grow up Korean.",
@@ -121,7 +121,7 @@ window.SITE = {
       { en: "Saturdays · Huntsville, AL", ko: "토요일 · 헌츠빌, AL" }
     ],
     ctaPrimary:     { en: "Enroll your child", ko: "자녀 등록하기" },
-    ctaPrimaryHref: "https://forms.gle/5q1wKwVnhNDnAexM6",
+    ctaPrimaryHref: "https://docs.google.com/forms/d/e/1FAIpQLSf9rUgMcbgRCNu4dze0cIu9VNH5qU8VvJzN-Z0A4tbiFcuy5Q/viewform",
     ctaSecondary:     { en: "Read our stories", ko: "학교 이야기" },
     ctaSecondaryHref: "#spotlight"
   },
@@ -510,8 +510,28 @@ window.SITE = {
                     ko: "아래 등록서를 작성해 주세요. 몇 분이면 충분합니다." },
       buttonLabel:{ en: "Open the registration form", ko: "등록서 작성하기" },
       /* Registration form for the upcoming semester. */
-      buttonHref: "https://forms.gle/5q1wKwVnhNDnAexM6"
+      buttonHref: "https://docs.google.com/forms/d/e/1FAIpQLSf9rUgMcbgRCNu4dze0cIu9VNH5qU8VvJzN-Z0A4tbiFcuy5Q/viewform"
     }
+  },
+
+  /* =================================================================
+     SPRING — the short sign-up landing page at /spring27/
+     This is where the QR code on school slides and flyers points.
+     Update the dates each term; the form link is `buttonHref`.
+     ================================================================= */
+  spring: {
+    eyebrow: { en: "Spring 2027 · January 16 – May 15", ko: "2027년 봄학기 · 1월 16일 – 5월 15일" },
+    title:   { en: "Sign up for the Spring Semester now.", ko: "지금 봄학기에 등록하세요." },
+    lede:    { en: "The registration form takes just a few minutes to fill out.",
+               ko: "등록서 작성은 몇 분이면 충분합니다." },
+    facts: [
+      { en: "Early registration · Dec 12 – 31",  ko: "조기등록 · 12월 12일 – 31일" },
+      { en: "Regular registration · Jan 1 – 10", ko: "정기등록 · 1월 1일 – 10일" },
+      { en: "Ages 4 through adult",              ko: "만 4세부터 성인까지" }
+    ],
+    buttonLabel: { en: "Open the registration form", ko: "등록서 작성하기" },
+    buttonHref:  "https://docs.google.com/forms/d/e/1FAIpQLSf9rUgMcbgRCNu4dze0cIu9VNH5qU8VvJzN-Z0A4tbiFcuy5Q/viewform",
+    exploreLabel: { en: "Explore the website", ko: "홈페이지 둘러보기" }
   },
 
   /* =================================================================
