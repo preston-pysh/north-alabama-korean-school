@@ -121,7 +121,7 @@ window.SITE = {
       { en: "Saturdays · Huntsville, AL", ko: "토요일 · 헌츠빌, AL" }
     ],
     ctaPrimary:     { en: "Enroll your child", ko: "자녀 등록하기" },
-    ctaPrimaryHref: "https://docs.google.com/forms/d/e/1FAIpQLSf9rUgMcbgRCNu4dze0cIu9VNH5qU8VvJzN-Z0A4tbiFcuy5Q/viewform",
+    ctaPrimaryHref: "https://docs.google.com/forms/d/1WofvGZ5Xqcb7sMgoCfI4f8WG72i2Tm9HjeMS02nmaQw/viewform",
     ctaSecondary:     { en: "Read our stories", ko: "학교 이야기" },
     ctaSecondaryHref: "#spotlight"
   },
@@ -510,7 +510,7 @@ window.SITE = {
                     ko: "아래 등록서를 작성해 주세요. 몇 분이면 충분합니다." },
       buttonLabel:{ en: "Open the registration form", ko: "등록서 작성하기" },
       /* Registration form for the upcoming semester. */
-      buttonHref: "https://docs.google.com/forms/d/e/1FAIpQLSf9rUgMcbgRCNu4dze0cIu9VNH5qU8VvJzN-Z0A4tbiFcuy5Q/viewform"
+      buttonHref: "https://docs.google.com/forms/d/1WofvGZ5Xqcb7sMgoCfI4f8WG72i2Tm9HjeMS02nmaQw/viewform"
     }
   },
 
@@ -530,7 +530,7 @@ window.SITE = {
       { en: "Ages 4 through adult",              ko: "만 4세부터 성인까지" }
     ],
     buttonLabel: { en: "Open the registration form", ko: "등록서 작성하기" },
-    buttonHref:  "https://docs.google.com/forms/d/e/1FAIpQLSf9rUgMcbgRCNu4dze0cIu9VNH5qU8VvJzN-Z0A4tbiFcuy5Q/viewform",
+    buttonHref:  "https://docs.google.com/forms/d/1WofvGZ5Xqcb7sMgoCfI4f8WG72i2Tm9HjeMS02nmaQw/viewform",
     exploreLabel: { en: "Explore the website", ko: "홈페이지 둘러보기" }
   },
 
